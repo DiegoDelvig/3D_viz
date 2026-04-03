@@ -13,7 +13,9 @@ Un petit moteur de rendu 3D "Wireframe" (fil de fer) écrit en C. Il permet de c
 2. Compilez le projet avec la commande :
    ```bash
    make
+   ```
 3. Lancez l'exécutable en lui donnant un modèle à afficher :
 ```bash
 ./3D_viz cube.json
+```
 (Modèles d'exemple inclus : cube.json, hearth.json, pyramide.json)
